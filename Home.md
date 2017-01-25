@@ -1,1 +1,7 @@
-Welcome to the wats4030-final wiki!
+WATS 4030 Final Project Wiki
+Seattle University Web Development Certificate Program
+Fall 2016
+
+
+
+
